@@ -9,8 +9,8 @@ const getUser = async () => {
 };
 
 export default async function Home() {
-  // const user = await getUser();
-  // console.log('home', user);
+  const user = await getUser();
+  console.log('home', user);
   const handleLogin = () => {
     console.log('login');
   };
