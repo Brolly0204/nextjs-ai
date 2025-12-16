@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "json": "json-server --watch db.json --port 3003"
   },
   "dependencies": {
     "@ai-sdk/deepseek": "^1.0.31",
@@ -14,6 +15,8 @@
     "@radix-ui/react-slot": "^1.2.4",
     "ai": "^5.0.110",
     "autoprefixer": "^10.4.22",
+    "axios": "^1.13.2",
+    "bootstrap": "^5.3.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.560.0",

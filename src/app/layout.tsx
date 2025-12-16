@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import './globals.css';
-
 import { Geist, Geist_Mono } from 'next/font/google';
-import Link from 'next/link';
+import Header from "@/components/header";
+import 'bootstrap/dist/css/bootstrap.css'
 
 // 预加载字体以避免hydration问题
 const geistSans = Geist({
@@ -40,10 +39,10 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
         suppressHydrationWarning
       >
-        { sheader }
-        <Link href='/setting'>Setting</Link>
-        {children}
-        { slider }
+        <div className="container py-3">
+          <Header />
+          {children}
+        </div>
       </body>
     </html>
   );

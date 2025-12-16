@@ -1,0 +1,46 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "age": 30,
+      "fullname": "John Doe",
+      "position": "Software Engineer"
+    },
+    {
+      "id": 2,
+      "age": 25,
+      "fullname": "Jane Smith",
+      "position": "Project Manager"
+    },
+    {
+      "id": 3,
+      "age": 35,
+      "fullname": "Bob Johnson",
+      "position": "Data Analyst"
+    },
+    {
+      "id": 4,
+      "age": 40,
+      "fullname": "Alice Williams",
+      "position": "Senior Engineer"
+    },
+    {
+      "fullname": "moto",
+      "position": "cto",
+      "age": 36,
+      "id": 5
+    },
+    {
+      "fullname": "Badu",
+      "position": "ceo",
+      "age": 38,
+      "id": 6
+    },
+    {
+      "fullname": "Cycle",
+      "position": "Project",
+      "age": 34,
+      "id": 7
+    }
+  ]
+}
