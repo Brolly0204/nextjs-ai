@@ -34,6 +34,11 @@ export default async function Home() {
 
   return (
     <main>
+      <div className="mb-4">
+        <Link href="/streaming-demo" className="btn btn-secondary">
+          查看流式传输演示
+        </Link>
+      </div>
       <h1>Employees: </h1>
       <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
         {employees}
