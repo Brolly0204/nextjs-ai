@@ -1,4 +1,6 @@
 'use server'
+import { Resend } from 'resend';
+import { EmailTemplate } from '@/components/email-template';
 import axios from 'axios'
 const sleep = (ms = 1000) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -21,4 +23,37 @@ export const addEmployee = async (prevState: any, formData: FormData) => {
     } catch (e) {
         return {success: false, message: e.message}
     }
+}
+
+
+
+const resend = new Resend(process.env.RESEND_API_KEY);
+
+interface SendEmailParams {
+  to: string[];
+  subject: string;
+  firstName: string;
+    context: string;
+}
+
+export async function sendEmail({ to, subject, firstName, context }: SendEmailParams) {
+  try {
+    const { data, error } = await resend.emails.send({
+      from: 'Acme <onboarding@resend.dev>',
+      to,
+      subject,
+      react: EmailTemplate({ firstName, context }),
+    });
+
+    if (error) {
+      throw new Error(error.message || 'Failed to send email');
+    }
+
+    return { success: true, data };
+  } catch (error) {
+    return { 
+      success: false, 
+      error: error instanceof Error ? error.message : 'Unknown error'
+    };
+  }
 }
